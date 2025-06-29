@@ -16,7 +16,7 @@ namespace Chapter.Singleton                         // Chapter 파일 안의 Sin
 
         private static T _instance;                 // private static T 형식의 _instance 선언 - 프로그램에서 하나만 존재하지만, 외부에서 접근 불가능한 함수
 
-        public static T Instance                    // static 형식의 Instance 선언         -> 해당 싱글톤의 타입 반환 함수
+        public static T Instance                    // static 형식의 Instance 선언         -> 해당 싱글톤의 타입 반환 함수       -> 싱글톤의 인스턴스를 사용할 때 사용
         {
             get
             {
